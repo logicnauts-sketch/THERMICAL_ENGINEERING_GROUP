@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+
+{% block title %}Cotización | THERMICAL ENGINEERING GROUP SRL{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/cotizacion.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<main class="cotizacion-page">
+
+    <section class="cotizacion-hero">
+        <div class="cotizacion-hero__content">
+            <span class="cotizacion-hero__eyebrow">
+                Solicitud técnica · Evaluación inicial · Respuesta profesional
+            </span>
+
+            <h1>Cotización</h1>
+
+            <p>
+                Solicite una revisión técnica inicial para su necesidad industrial.
+                Nuestro equipo evaluará la información enviada y le dará una respuesta adecuada.
+            </p>
+        </div>
+
+        <div class="cotizacion-hero__panel">
+            <span>Atención empresarial</span>
+
+            <h2>Cuéntenos qué necesita realizar.</h2>
+
+            <p>
+                Complete los datos básicos del trabajo para que podamos revisar su solicitud
+                con criterio técnico.
+            </p>
+        </div>
+    </section>
+
+    <section class="cotizacion-section">
+        <div class="cotizacion-layout">
+
+            <div class="cotizacion-info">
+                <span>Formulario de solicitud</span>
+
+                <h2>Complete los datos básicos del proyecto.</h2>
+
+                <p>
+                    Esta solicitud no genera un precio automático. La información será revisada
+                    por nuestro equipo antes de emitir una respuesta formal.
+                </p>
+
+                <ul>
+                    <li>Soldadura industrial</li>
+                    <li>Fabricación metálica</li>
+                    <li>Mantenimiento técnico</li>
+                    <li>Reparación o montaje</li>
+                </ul>
+            </div>
+
+            <form class="cotizacion-form" action="{{ url_for('cotizacion.enviar') }}" method="POST">
+
+                <div class="cotizacion-form__group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                </div>
+
+                <div class="cotizacion-form__group">
+                    <label for="empresa">Empresa</label>
+                    <input type="text" id="empresa" name="empresa" placeholder="Nombre de la empresa">
+                </div>
+
+                <div class="cotizacion-form__row">
+                    <div class="cotizacion-form__group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 809 000 0000" required>
+                    </div>
+
+                    <div class="cotizacion-form__group">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="correo@empresa.com">
+                    </div>
+                </div>
+
+                <div class="cotizacion-form__row">
+                    <div class="cotizacion-form__group">
+                        <label for="servicio">Servicio requerido</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="" selected disabled>Seleccione un servicio</option>
+                            <option value="Soldadura industrial">Soldadura industrial</option>
+                            <option value="Fabricación metálica">Fabricación metálica</option>
+                            <option value="Mantenimiento industrial">Mantenimiento industrial</option>
+                            <option value="Montaje metalmecánico">Montaje metalmecánico</option>
+                            <option value="Reparación de estructuras">Reparación de estructuras</option>
+                            <option value="Producto industrial">Producto industrial</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="cotizacion-form__group">
+                        <label for="urgencia">Nivel de urgencia</label>
+                        <select id="urgencia" name="urgencia">
+                            <option value="" selected disabled>Seleccione una opción</option>
+                            <option value="Normal">Normal</option>
+                            <option value="Prioritaria">Prioritaria</option>
+                            <option value="Urgente">Urgente</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="cotizacion-form__group">
+                    <label for="ubicacion">Ubicación del trabajo</label>
+                    <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej: La Vega, Santiago, Santo Domingo">
+                </div>
+
+                <div class="cotizacion-form__group">
+                    <label for="descripcion">Descripción de la necesidad</label>
+                    <textarea id="descripcion" name="descripcion" rows="6" placeholder="Describa brevemente el trabajo, medidas aproximadas, condiciones o necesidad técnica." required></textarea>
+                </div>
+
+                <button type="submit" class="cotizacion-form__button">
+                    Enviar solicitud
+                </button>
+
+                <p class="cotizacion-form__note">
+                    Su solicitud será revisada antes de emitir una respuesta o cotización formal.
+                </p>
+
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+{% endblock %}

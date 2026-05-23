@@ -1,0 +1,256 @@
+{% extends "base.html" %}
+
+{% block title %}Empresa | THERMICAL ENGINEERING GROUP SRL{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/empresa.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<main class="empresa-page">
+
+    <!-- HERO EMPRESA -->
+    <section class="empresa-hero">
+        <div class="empresa-hero__content">
+            <span class="empresa-hero__eyebrow">
+                Empresa industrial · Capacidad técnica · Compromiso operativo
+            </span>
+
+            <h1>
+                THERMICAL ENGINEERING GROUP SRL
+            </h1>
+
+            <p>
+                Capacidad técnica, precisión industrial y compromiso operativo para empresas
+                que requieren soluciones confiables en soldadura, metalmecánica, fabricación
+                y mantenimiento técnico.
+            </p>
+        </div>
+
+        <div class="empresa-hero__panel">
+            <span>Perfil institucional</span>
+
+            <h2>Soluciones técnicas para operaciones reales.</h2>
+
+            <p>
+                Trabajamos con enfoque empresarial, responsabilidad técnica y sentido operativo
+                para responder a necesidades industriales donde la calidad, el tiempo y la
+                seguridad son fundamentales.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- QUIÉNES SOMOS -->
+    <section class="empresa-section empresa-section--intro">
+        <div class="empresa-section-header">
+            <span>Quiénes somos</span>
+
+            <h2>Una empresa orientada al soporte industrial de alto compromiso.</h2>
+
+            <p>
+                Nuestra prioridad es brindar soluciones claras, funcionales y confiables para
+                empresas que necesitan mantener sus operaciones en marcha.
+            </p>
+        </div>
+
+        <div class="empresa-intro-grid">
+            <div class="empresa-intro-text">
+                <p>
+                    THERMICAL ENGINEERING GROUP SRL es una empresa enfocada en servicios
+                    industriales, soldadura, metalmecánica, fabricación, reparación y
+                    mantenimiento técnico para empresas, industrias, comercios y proyectos
+                    especiales.
+                </p>
+
+                <p>
+                    Entendemos que cada trabajo industrial requiere precisión, responsabilidad
+                    y cumplimiento. Por eso evaluamos cada necesidad con criterio técnico antes
+                    de proponer una solución.
+                </p>
+
+                <p>
+                    Nuestro enfoque combina capacidad operativa, comunicación directa y ejecución
+                    responsable para responder a trabajos donde no hay espacio para la improvisación.
+                </p>
+            </div>
+
+            <div class="empresa-intro-card">
+                <h3>Nuestra base de trabajo</h3>
+
+                <ul>
+                    <li>Precisión técnica</li>
+                    <li>Responsabilidad operativa</li>
+                    <li>Compromiso con la seguridad</li>
+                    <li>Soluciones adaptadas al cliente</li>
+                    <li>Trabajo orientado a empresas</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CAPACIDAD TÉCNICA -->
+    <section class="empresa-section empresa-section--dark">
+        <div class="empresa-section-header empresa-section-header--light">
+            <span>Capacidad técnica</span>
+
+            <h2>Servicios pensados para empresas que necesitan resultados confiables.</h2>
+
+            <p>
+                Nuestra operación está enfocada en resolver necesidades prácticas dentro
+                de entornos industriales, comerciales y metalmecánicos.
+            </p>
+        </div>
+
+        <div class="empresa-capacity-grid">
+            <article>
+                <span>01</span>
+
+                <h3>Soldadura industrial</h3>
+
+                <p>
+                    Trabajos de soldadura para estructuras, piezas, soportes, componentes
+                    y soluciones técnicas de uso industrial.
+                </p>
+            </article>
+
+            <article>
+                <span>02</span>
+
+                <h3>Fabricación metálica</h3>
+
+                <p>
+                    Fabricación de elementos metálicos, estructuras, bases, soportes y piezas
+                    ajustadas a requerimientos específicos.
+                </p>
+            </article>
+
+            <article>
+                <span>03</span>
+
+                <h3>Mantenimiento técnico</h3>
+
+                <p>
+                    Soporte para mantenimiento, reparación, adecuación y mejora de elementos
+                    industriales o metalmecánicos.
+                </p>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- MISIÓN / VISIÓN / VALORES -->
+    <section class="empresa-section empresa-section--values">
+        <div class="empresa-values-grid">
+            <article>
+                <span>Misión</span>
+
+                <h3>Responder con soluciones industriales confiables.</h3>
+
+                <p>
+                    Brindar servicios técnicos de soldadura, fabricación y mantenimiento
+                    con calidad, responsabilidad y enfoque en las necesidades reales de
+                    cada cliente.
+                </p>
+            </article>
+
+            <article>
+                <span>Visión</span>
+
+                <h3>Ser un aliado técnico para empresas del país.</h3>
+
+                <p>
+                    Consolidarnos como una empresa confiable en el sector industrial,
+                    reconocida por su precisión, compromiso y capacidad de respuesta.
+                </p>
+            </article>
+
+            <article>
+                <span>Valores</span>
+
+                <h3>Trabajo serio, claro y responsable.</h3>
+
+                <p>
+                    Seguridad, cumplimiento, honestidad técnica, responsabilidad,
+                    precisión y compromiso con cada proyecto realizado.
+                </p>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- DIFERENCIALES -->
+    <section class="empresa-section empresa-section--differentials">
+        <div class="empresa-section-header">
+            <span>Por qué confiar en nosotros</span>
+
+            <h2>Un enfoque técnico para trabajos donde no hay espacio para improvisar.</h2>
+        </div>
+
+        <div class="empresa-differentials-grid">
+            <article>
+                <h3>Evaluación responsable</h3>
+
+                <p>
+                    Analizamos cada solicitud antes de proponer una solución, entendiendo
+                    el contexto operativo y técnico del trabajo.
+                </p>
+            </article>
+
+            <article>
+                <h3>Comunicación clara</h3>
+
+                <p>
+                    Mantenemos una comunicación directa sobre el alcance del trabajo,
+                    los requerimientos y las condiciones de ejecución.
+                </p>
+            </article>
+
+            <article>
+                <h3>Trabajo orientado a empresas</h3>
+
+                <p>
+                    Nuestro servicio está pensado para clientes que necesitan proveedores
+                    técnicos confiables, organizados y responsables.
+                </p>
+            </article>
+
+            <article>
+                <h3>Compromiso operativo</h3>
+
+                <p>
+                    Entendemos que un trabajo industrial impacta tiempo, seguridad,
+                    operación y continuidad del negocio.
+                </p>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- CTA FINAL -->
+    <section class="empresa-cta">
+        <div class="empresa-cta__content">
+            <span>Trabajemos su próximo proyecto</span>
+
+            <h2>¿Necesita una solución industrial en soldadura, fabricación o mantenimiento?</h2>
+
+            <p>
+                Envíenos los detalles de su necesidad y nuestro equipo revisará la solicitud
+                para ofrecerle una respuesta técnica adecuada.
+            </p>
+        </div>
+
+        <a href="{{ url_for('cotizacion.index') }}" class="empresa-cta__button">
+            Solicitar cotización
+        </a>
+    </section>
+
+</main>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/empresa.js') }}?v=2"></script>
+{% endblock %}

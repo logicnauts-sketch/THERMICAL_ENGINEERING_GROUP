@@ -1,0 +1,389 @@
+/* CONTACTO | THERMICAL ENGINEERING GROUP SRL */
+
+.contacto-page {
+    --navy: #13293d;
+    --navy-2: #1f3a50;
+    --steel: #647887;
+    --steel-soft: #dfe8eb;
+    --cream: #f5f1ea;
+    --white: #ffffff;
+    --text: #1f2d38;
+    --muted: #657580;
+    --border: #d7e0e4;
+    --accent: #d99352;
+    --accent-dark: #a96835;
+    --accent-soft: #f4ddc6;
+    --shadow: 0 18px 45px rgba(19, 41, 61, 0.11);
+
+    background: var(--cream);
+    color: var(--text);
+}
+
+/* HERO */
+
+.contacto-hero {
+    position: relative;
+    min-height: 540px;
+    padding: 7rem max(6%, calc((100% - 1180px) / 2)) 5rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) 390px;
+    align-items: end;
+    gap: 3rem;
+    color: var(--white);
+    overflow: hidden;
+    background:
+        linear-gradient(120deg, rgba(19, 41, 61, 0.94), rgba(31, 58, 80, 0.72)),
+        url("../img/contacto/contacto-hero.jpg") center/cover no-repeat;
+}
+
+.contacto-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(217, 147, 82, 0.24), transparent 30%),
+        linear-gradient(90deg, rgba(19, 41, 61, 0.9), rgba(19, 41, 61, 0.2));
+}
+
+.contacto-hero::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 120px;
+    background: linear-gradient(to bottom, transparent, var(--cream));
+}
+
+.contacto-hero__content,
+.contacto-hero__panel {
+    position: relative;
+    z-index: 2;
+}
+
+.contacto-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1.1rem;
+    color: var(--accent-soft);
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.contacto-hero__eyebrow::before {
+    content: "";
+    width: 36px;
+    height: 2px;
+    background: var(--accent);
+}
+
+.contacto-hero h1 {
+    max-width: 850px;
+    margin: 0 0 1.3rem;
+    font-size: clamp(2.4rem, 5.4vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: -0.055em;
+    font-weight: 900;
+}
+
+.contacto-hero__content p {
+    max-width: 720px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 1.08rem;
+    line-height: 1.75;
+}
+
+.contacto-hero__panel {
+    padding: 1.8rem;
+    border-radius: 1.35rem;
+    background: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(16px);
+    box-shadow: var(--shadow);
+}
+
+.contacto-hero__panel span {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    color: var(--accent-soft);
+    font-size: 0.76rem;
+    font-weight: 900;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.contacto-hero__panel h2 {
+    margin: 0 0 0.9rem;
+    font-size: 1.45rem;
+    line-height: 1.17;
+}
+
+.contacto-hero__panel p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.76);
+    line-height: 1.65;
+}
+
+/* CONTACTO SECTION */
+
+.contacto-section {
+    padding: 6rem 6%;
+    background: linear-gradient(180deg, var(--cream), var(--white));
+}
+
+.contacto-layout {
+    width: min(1180px, 100%);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 0.9fr 1.15fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+/* INFO */
+
+.contacto-info {
+    padding: 2.2rem;
+    border-radius: 1.25rem;
+    background: var(--navy);
+    color: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.contacto-info > span {
+    display: inline-block;
+    margin-bottom: 0.9rem;
+    color: var(--accent-soft);
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+}
+
+.contacto-info h2 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+}
+
+.contacto-info > p {
+    margin: 0 0 1.4rem;
+    color: rgba(255, 255, 255, 0.76);
+    line-height: 1.75;
+}
+
+.contacto-info__list {
+    display: grid;
+    gap: 1rem;
+}
+
+.contacto-info__list div {
+    padding: 1rem;
+    border-radius: 0.9rem;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.contacto-info__list strong {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: var(--accent-soft);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.contacto-info__list p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.6;
+}
+
+/* FORM */
+
+.contacto-form {
+    padding: 2.2rem;
+    border-radius: 1.25rem;
+    background: var(--white);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+.contacto-form__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.contacto-form__group {
+    display: grid;
+    gap: 0.45rem;
+    margin-bottom: 1rem;
+}
+
+.contacto-form__group label {
+    color: var(--navy);
+    font-size: 0.9rem;
+    font-weight: 800;
+}
+
+.contacto-form__group input,
+.contacto-form__group select,
+.contacto-form__group textarea {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    background: var(--cream);
+    color: var(--text);
+    font: inherit;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.contacto-form__group input:focus,
+.contacto-form__group select:focus,
+.contacto-form__group textarea:focus {
+    border-color: var(--accent);
+    background: var(--white);
+    box-shadow: 0 0 0 4px rgba(217, 147, 82, 0.16);
+}
+
+.contacto-form__group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contacto-form__button {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 0.4rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--white);
+    font-size: 0.95rem;
+    font-weight: 900;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.contacto-form__button:hover {
+    background: var(--accent-dark);
+    transform: translateY(-2px);
+}
+
+.contacto-form__note {
+    margin: 1rem 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* CTA */
+
+.contacto-cta {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 2rem;
+    padding: 4rem max(6%, calc((100% - 1180px) / 2));
+    color: var(--white);
+    background:
+        radial-gradient(circle at 82% 18%, rgba(217, 147, 82, 0.22), transparent 28%),
+        linear-gradient(135deg, rgba(19, 41, 61, 0.98), rgba(31, 58, 80, 0.95));
+}
+
+.contacto-cta__content span {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    color: var(--accent-soft);
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+}
+
+.contacto-cta__content h2 {
+    max-width: 780px;
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+    font-weight: 900;
+}
+
+.contacto-cta__content p {
+    max-width: 680px;
+    margin: 1rem 0 0;
+    color: rgba(255, 255, 255, 0.74);
+    line-height: 1.7;
+}
+
+.contacto-cta__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 1.35rem;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--white);
+    font-size: 0.92rem;
+    font-weight: 800;
+    box-shadow: 0 14px 28px rgba(217, 147, 82, 0.26);
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.contacto-cta__button:hover {
+    background: var(--accent-dark);
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .contacto-hero,
+    .contacto-layout,
+    .contacto-form__row,
+    .contacto-cta {
+        grid-template-columns: 1fr;
+    }
+
+    .contacto-hero {
+        align-items: center;
+    }
+
+    .contacto-hero__panel {
+        max-width: 680px;
+    }
+}
+
+@media (max-width: 640px) {
+    .contacto-hero {
+        min-height: auto;
+        padding: 5.25rem 1.2rem 4rem;
+    }
+
+    .contacto-section {
+        padding: 4rem 1.2rem;
+    }
+
+    .contacto-info,
+    .contacto-form,
+    .contacto-hero__panel {
+        padding: 1.5rem;
+        border-radius: 1.1rem;
+    }
+
+    .contacto-cta {
+        padding: 3.5rem 1.2rem;
+    }
+
+    .contacto-cta__button {
+        width: 100%;
+    }
+}

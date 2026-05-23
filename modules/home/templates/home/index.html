@@ -1,0 +1,343 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio | THERMICAL ENGINEERING GROUP SRL{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<main class="home-page">
+
+    <!-- HERO PRINCIPAL -->
+    <section class="home-hero" data-home-hero>
+        <div class="home-hero__overlay"></div>
+
+        <div class="home-hero__content" data-reveal>
+            <span class="home-hero__eyebrow">
+                Soldadura industrial · Metalmecánica · Mantenimiento técnico
+            </span>
+
+            <h1 class="home-hero__title">
+                Soluciones industriales para empresas que no pueden detenerse.
+            </h1>
+
+            <p class="home-hero__description">
+                En THERMICAL ENGINEERING GROUP SRL ofrecemos servicios especializados en soldadura,
+                fabricación metálica, mantenimiento y soporte técnico industrial para operaciones de alto rendimiento.
+            </p>
+
+            <div class="home-hero__actions">
+                <a href="/cotizacion/" class="home-btn home-btn--primary">
+                    Solicitar cotización
+                </a>
+
+                <a href="/servicios/" class="home-btn home-btn--secondary">
+                    Ver servicios
+                </a>
+            </div>
+        </div>
+
+        <aside class="home-hero__panel" data-reveal>
+            <p class="home-hero__panel-label">Enfoque operativo</p>
+
+            <h2>Precisión, seguridad y continuidad industrial.</h2>
+
+            <p>
+                Trabajamos con criterio técnico para apoyar procesos donde la calidad,
+                el tiempo de respuesta y la confiabilidad son fundamentales.
+            </p>
+        </aside>
+    </section>
+
+
+    <!-- FRANJA DE AUTORIDAD -->
+    <section class="home-trust-strip" aria-label="Indicadores de confianza">
+        <div class="home-trust-strip__item" data-reveal>
+            <span>01</span>
+            <p>Soluciones para empresas industriales</p>
+        </div>
+
+        <div class="home-trust-strip__item" data-reveal>
+            <span>02</span>
+            <p>Personal técnico especializado</p>
+        </div>
+
+        <div class="home-trust-strip__item" data-reveal>
+            <span>03</span>
+            <p>Servicios de soldadura y metalmecánica</p>
+        </div>
+
+        <div class="home-trust-strip__item" data-reveal>
+            <span>04</span>
+            <p>Atención en República Dominicana</p>
+        </div>
+    </section>
+
+
+    <!-- PRESENTACIÓN BREVE -->
+    <section class="home-section home-section--intro">
+        <div class="home-section-header" data-reveal>
+            <span class="home-section-kicker">Quiénes somos</span>
+
+            <h2>Una empresa orientada al soporte industrial real.</h2>
+        </div>
+
+        <div class="home-intro-grid">
+            <div class="home-intro-text" data-reveal>
+                <p>
+                    THERMICAL ENGINEERING GROUP SRL es una empresa enfocada en brindar soluciones
+                    técnicas para industrias, plantas, comercios y empresas que requieren trabajos
+                    de soldadura, fabricación, reparación y mantenimiento con responsabilidad profesional.
+                </p>
+
+                <p>
+                    Nuestro objetivo es responder con precisión, seguridad y cumplimiento a necesidades
+                    industriales donde cada detalle técnico puede afectar la continuidad de una operación.
+                </p>
+
+                <a href="/empresa/" class="home-text-link">
+                    Conocer la empresa
+                </a>
+            </div>
+
+            <div class="home-intro-card" data-reveal>
+                <h3>Capacidad técnica aplicada</h3>
+
+                <ul>
+                    <li>Soldadura industrial</li>
+                    <li>Fabricación y reparación metálica</li>
+                    <li>Mantenimiento técnico</li>
+                    <li>Soluciones a medida para empresas</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SERVICIOS DESTACADOS -->
+    <section class="home-section home-section--dark">
+        <div class="home-section-header home-section-header--light" data-reveal>
+            <span class="home-section-kicker">Lo que hacemos</span>
+
+            <h2>Servicios industriales diseñados para trabajo exigente.</h2>
+
+            <p>
+                Desarrollamos soluciones para empresas que necesitan resultados confiables,
+                ejecución responsable y soporte técnico especializado.
+            </p>
+        </div>
+
+        <div class="home-services-grid">
+            <article class="home-service-card" data-reveal>
+                <span class="home-service-card__number">01</span>
+
+                <h3>Soldadura industrial</h3>
+
+                <p>
+                    Trabajos de soldadura para estructuras, piezas, componentes y necesidades
+                    técnicas de operación industrial.
+                </p>
+
+                <a href="/servicios/">Ver servicio</a>
+            </article>
+
+            <article class="home-service-card" data-reveal>
+                <span class="home-service-card__number">02</span>
+
+                <h3>Fabricación metálica</h3>
+
+                <p>
+                    Desarrollo de soluciones metálicas, soportes, bases, estructuras y piezas
+                    adaptadas a los requerimientos del cliente.
+                </p>
+
+                <a href="/servicios/">Ver servicio</a>
+            </article>
+
+            <article class="home-service-card" data-reveal>
+                <span class="home-service-card__number">03</span>
+
+                <h3>Mantenimiento industrial</h3>
+
+                <p>
+                    Apoyo técnico para mantenimiento, adecuaciones, reparaciones y mejoras en
+                    entornos industriales.
+                </p>
+
+                <a href="/servicios/">Ver servicio</a>
+            </article>
+
+            <article class="home-service-card" data-reveal>
+                <span class="home-service-card__number">04</span>
+
+                <h3>Soluciones a medida</h3>
+
+                <p>
+                    Evaluamos cada necesidad técnica y proponemos una solución práctica,
+                    segura y alineada con la operación del cliente.
+                </p>
+
+                <a href="/cotizacion/">Cotizar trabajo</a>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- PROCESO -->
+    <section class="home-section home-section--process">
+        <div class="home-section-header" data-reveal>
+            <span class="home-section-kicker">Proceso de trabajo</span>
+
+            <h2>Una ruta clara desde la solicitud hasta la ejecución.</h2>
+        </div>
+
+        <div class="home-process-grid">
+            <article class="home-process-step" data-reveal>
+                <span>Paso 1</span>
+
+                <h3>Levantamiento técnico</h3>
+
+                <p>
+                    Recibimos la solicitud, analizamos el tipo de trabajo y recopilamos la
+                    información necesaria para entender la necesidad real.
+                </p>
+            </article>
+
+            <article class="home-process-step" data-reveal>
+                <span>Paso 2</span>
+
+                <h3>Evaluación y propuesta</h3>
+
+                <p>
+                    Revisamos los detalles del proyecto y preparamos una respuesta técnica
+                    con el alcance del servicio requerido.
+                </p>
+            </article>
+
+            <article class="home-process-step" data-reveal>
+                <span>Paso 3</span>
+
+                <h3>Ejecución responsable</h3>
+
+                <p>
+                    Realizamos el trabajo con enfoque en seguridad, precisión y cumplimiento
+                    de los requerimientos acordados.
+                </p>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- SECTORES -->
+    <section class="home-section home-section--sectors">
+        <div class="home-section-header" data-reveal>
+            <span class="home-section-kicker">Sectores atendidos</span>
+
+            <h2>Soporte para empresas, plantas y operaciones industriales.</h2>
+        </div>
+
+        <div class="home-sectors-grid">
+            <div class="home-sector-item" data-reveal>Industrias</div>
+            <div class="home-sector-item" data-reveal>Plantas de producción</div>
+            <div class="home-sector-item" data-reveal>Comercios</div>
+            <div class="home-sector-item" data-reveal>Constructoras</div>
+            <div class="home-sector-item" data-reveal>Mantenimiento técnico</div>
+            <div class="home-sector-item" data-reveal>Proyectos especiales</div>
+        </div>
+    </section>
+
+
+    <!-- PRODUCTOS / SOLUCIONES -->
+    <section class="home-section home-section--products-preview">
+        <div class="home-products-preview" data-reveal>
+            <div class="home-products-preview__content">
+                <span class="home-section-kicker">Productos y soluciones</span>
+
+                <h2>Fabricación y componentes metálicos según necesidad técnica.</h2>
+
+                <p>
+                    Presentamos soluciones fabricadas, piezas metálicas, estructuras, soportes
+                    y trabajos personalizados para empresas que requieren componentes confiables.
+                </p>
+
+                <a href="/productos/" class="home-btn home-btn--primary">
+                    Ver productos
+                </a>
+            </div>
+
+            <div class="home-products-preview__list">
+                <div>Componentes metálicos</div>
+                <div>Estructuras y soportes</div>
+                <div>Piezas personalizadas</div>
+                <div>Soluciones industriales</div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="home-section home-section--why">
+        <div class="home-section-header" data-reveal>
+            <span class="home-section-kicker">Por qué elegirnos</span>
+
+            <h2>Una empresa técnica, seria y orientada a resultados.</h2>
+        </div>
+
+        <div class="home-why-grid">
+            <article data-reveal>
+                <h3>Responsabilidad</h3>
+
+                <p>
+                    Entendemos que un trabajo industrial mal ejecutado puede afectar tiempo,
+                    seguridad y operación.
+                </p>
+            </article>
+
+            <article data-reveal>
+                <h3>Precisión técnica</h3>
+
+                <p>
+                    Trabajamos con atención al detalle, cuidando el acabado, la resistencia
+                    y la funcionalidad de cada solución.
+                </p>
+            </article>
+
+            <article data-reveal>
+                <h3>Enfoque empresarial</h3>
+
+                <p>
+                    Atendemos necesidades de empresas que buscan proveedores confiables,
+                    organizados y con criterio técnico.
+                </p>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- CTA FINAL -->
+    <section class="home-cta" data-reveal>
+        <div class="home-cta__content">
+            <span>Solicite una evaluación técnica</span>
+
+            <h2>¿Necesita soldadura, fabricación o mantenimiento industrial?</h2>
+
+            <p>
+                Envíenos los detalles de su necesidad y nuestro equipo revisará su solicitud
+                para ofrecerle una respuesta adecuada.
+            </p>
+        </div>
+
+        <a href="/cotizacion/" class="home-btn home-btn--primary">
+            Solicitar cotización
+        </a>
+    </section>
+
+</main>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/home.js') }}"></script>
+{% endblock %}

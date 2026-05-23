@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+
+{% block title %}Productos | THERMICAL ENGINEERING GROUP SRL{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/productos.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<main class="productos-page">
+
+    <!-- HERO PRODUCTOS -->
+    <section class="productos-hero">
+        <div class="productos-hero__content">
+            <span class="productos-hero__eyebrow">
+                Productos industriales · Soluciones metálicas · Equipos importados
+            </span>
+
+            <h1>Productos y soluciones industriales para empresas.</h1>
+
+            <p>
+                Presentamos productos, componentes y soluciones industriales disponibles
+                para empresas que requieren materiales, equipos o piezas confiables para
+                sus operaciones.
+            </p>
+        </div>
+
+        <div class="productos-hero__panel">
+            <span>Catálogo inicial</span>
+
+            <h2>Productos seleccionados para uso técnico e industrial.</h2>
+
+            <p>
+                Esta sección funciona como una presentación comercial inicial y puede crecer
+                luego hacia un módulo administrativo completo.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- PRODUCTOS PRINCIPALES -->
+    <section class="productos-section productos-section--main">
+        <div class="productos-section-header">
+            <span>Productos disponibles</span>
+
+            <h2>Soluciones pensadas para trabajo industrial y metalmecánico.</h2>
+
+            <p>
+                Consulte nuestros productos destacados. Los precios pueden variar según
+                disponibilidad, cantidad requerida y condiciones del proyecto.
+            </p>
+        </div>
+
+        <div class="productos-grid">
+
+            <article class="producto-card">
+                <div class="producto-card__image">
+                    <img src="{{ url_for('static', filename='img/productos/producto-1.jpg') }}" alt="Electrodos industriales para soldadura">
+                </div>
+
+                <div class="producto-card__body">
+                    <span class="producto-card__tag">Soldadura</span>
+
+                    <h3>Electrodos industriales</h3>
+
+                    <p>
+                        Electrodos para trabajos de soldadura en estructuras, piezas metálicas
+                        y mantenimiento industrial.
+                    </p>
+
+                    <div class="producto-card__footer">
+                        <strong>RD$ X,XXX</strong>
+                        <a href="{{ url_for('cotizacion.index') }}">Cotizar</a>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="producto-card">
+                <div class="producto-card__image">
+                    <img src="{{ url_for('static', filename='img/productos/producto-2.jpg') }}" alt="Discos de corte industrial">
+                </div>
+
+                <div class="producto-card__body">
+                    <span class="producto-card__tag">Corte</span>
+
+                    <h3>Discos de corte</h3>
+
+                    <p>
+                        Discos para corte de metal, mantenimiento técnico y trabajos
+                        metalmecánicos de uso comercial e industrial.
+                    </p>
+
+                    <div class="producto-card__footer">
+                        <strong>RD$ X,XXX</strong>
+                        <a href="{{ url_for('cotizacion.index') }}">Cotizar</a>
+                    </div>
+                </div>
+            </article>
+
+
+            <article class="producto-card">
+                <div class="producto-card__image">
+                    <img src="{{ url_for('static', filename='img/productos/producto-3.jpg') }}" alt="Herramientas industriales importadas">
+                </div>
+
+                <div class="producto-card__body">
+                    <span class="producto-card__tag">Importado</span>
+
+                    <h3>Herramientas industriales</h3>
+
+                    <p>
+                        Herramientas y accesorios importados para soporte técnico, montaje,
+                        mantenimiento y trabajos industriales especializados.
+                    </p>
+
+                    <div class="producto-card__footer">
+                        <strong>RD$ X,XXX</strong>
+                        <a href="{{ url_for('cotizacion.index') }}">Cotizar</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- PRODUCTOS IMPORTADOS -->
+    <section class="productos-section productos-section--importados">
+        <div class="productos-importados">
+            <div class="productos-importados__content">
+                <span>También podrían interesarte</span>
+
+                <h2>Nuestros productos importados.</h2>
+
+                <p>
+                    Además de nuestras soluciones industriales, podemos presentar productos
+                    importados seleccionados para empresas que buscan herramientas, accesorios
+                    o materiales técnicos de calidad.
+                </p>
+
+                <a href="{{ url_for('cotizacion.index') }}" class="productos-importados__button">
+                    Consultar disponibilidad
+                </a>
+            </div>
+
+            <div class="productos-importados__list">
+                <div>Herramientas técnicas</div>
+                <div>Accesorios industriales</div>
+                <div>Consumibles para soldadura</div>
+                <div>Componentes metálicos</div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA FINAL -->
+    <section class="productos-cta">
+        <div class="productos-cta__content">
+            <span>Solicite información</span>
+
+            <h2>¿Busca un producto o solución industrial específica?</h2>
+
+            <p>
+                Envíenos los detalles del producto que necesita y nuestro equipo revisará
+                disponibilidad, precio y opciones según su requerimiento.
+            </p>
+        </div>
+
+        <a href="{{ url_for('cotizacion.index') }}" class="productos-cta__button">
+            Solicitar cotización
+        </a>
+    </section>
+
+</main>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/productos.js') }}"></script>
+{% endblock %}

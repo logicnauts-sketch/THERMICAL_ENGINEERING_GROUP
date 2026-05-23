@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}Solicitud enviada | THERMICAL ENGINEERING GROUP SRL{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/cotizacion.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<main class="cotizacion-page">
+
+    <section class="cotizacion-resultado">
+        <div class="cotizacion-resultado__card">
+            <span class="cotizacion-resultado__eyebrow">
+                Solicitud recibida
+            </span>
+
+            <h1>Gracias por contactarnos.</h1>
+
+            <p>
+                Su solicitud de cotización fue recibida correctamente. Nuestro equipo revisará
+                la información enviada y le contactará para dar seguimiento.
+            </p>
+
+            <div class="cotizacion-resumen">
+                <h2>Resumen de solicitud</h2>
+
+                <div class="cotizacion-resumen__grid">
+                    <div>
+                        <span>Nombre</span>
+                        <strong>{{ datos.nombre }}</strong>
+                    </div>
+
+                    <div>
+                        <span>Empresa</span>
+                        <strong>{{ datos.empresa or "No especificada" }}</strong>
+                    </div>
+
+                    <div>
+                        <span>Teléfono</span>
+                        <strong>{{ datos.telefono }}</strong>
+                    </div>
+
+                    <div>
+                        <span>Correo</span>
+                        <strong>{{ datos.correo or "No especificado" }}</strong>
+                    </div>
+
+                    <div>
+                        <span>Servicio</span>
+                        <strong>{{ datos.servicio }}</strong>
+                    </div>
+
+                    <div>
+                        <span>Urgencia</span>
+                        <strong>{{ datos.urgencia or "No especificada" }}</strong>
+                    </div>
+                </div>
+
+                <div class="cotizacion-resumen__description">
+                    <span>Descripción</span>
+                    <p>{{ datos.descripcion }}</p>
+                </div>
+            </div>
+
+            <div class="cotizacion-resultado__actions">
+                <a href="{{ url_for('home.index') }}" class="cotizacion-link">
+                    Volver al inicio
+                </a>
+
+                <a href="{{ url_for('cotizacion.index') }}" class="cotizacion-button">
+                    Enviar otra solicitud
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+{% endblock %}

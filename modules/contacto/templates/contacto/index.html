@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+
+{% block title %}Contacto | THERMICAL ENGINEERING GROUP SRL{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/contacto.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<main class="contacto-page">
+
+    <!-- HERO CONTACTO -->
+    <section class="contacto-hero">
+        <div class="contacto-hero__content">
+            <span class="contacto-hero__eyebrow">
+                Contacto directo · Atención empresarial · Coordinación técnica
+            </span>
+
+            <h1>Contacto</h1>
+
+            <p>
+                Canal directo para consultas, coordinación técnica, solicitudes de información
+                y atención empresarial relacionada con servicios industriales, soldadura,
+                fabricación y mantenimiento.
+            </p>
+        </div>
+
+        <div class="contacto-hero__panel">
+            <span>Respuesta profesional</span>
+
+            <h2>Hablemos de su necesidad técnica.</h2>
+
+            <p>
+                Puede contactarnos para coordinar una visita, solicitar información de servicios,
+                consultar disponibilidad o iniciar una solicitud de cotización.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- INFORMACIÓN Y FORMULARIO -->
+    <section class="contacto-section">
+        <div class="contacto-layout">
+
+            <!-- INFORMACIÓN -->
+            <div class="contacto-info">
+                <span>Información de contacto</span>
+
+                <h2>THERMICAL ENGINEERING GROUP SRL</h2>
+
+                <p>
+                    Estamos disponibles para atender consultas empresariales, solicitudes
+                    técnicas y coordinación de servicios industriales.
+                </p>
+
+                <div class="contacto-info__list">
+                    <div>
+                        <strong>Dirección</strong>
+                        <p>C. Manuel Ubaldo Gómez #1, Barrio La Riviera, La Vega</p>
+                    </div>
+
+                    <div>
+                        <strong>Teléfono</strong>
+                        <p>1 809 855 7676</p>
+                    </div>
+
+                    <div>
+                        <strong>Correo electrónico</strong>
+                        <p>martinfmaria@yahoo.es</p>
+                    </div>
+
+                    <div>
+                        <strong>Horario</strong>
+                        <p>Lunes a sábado · 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- FORMULARIO -->
+            <form class="contacto-form" action="#" method="POST">
+
+                <div class="contacto-form__group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                </div>
+
+                <div class="contacto-form__group">
+                    <label for="empresa">Empresa</label>
+                    <input type="text" id="empresa" name="empresa" placeholder="Nombre de la empresa">
+                </div>
+
+                <div class="contacto-form__row">
+                    <div class="contacto-form__group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 809 000 0000" required>
+                    </div>
+
+                    <div class="contacto-form__group">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="correo@empresa.com">
+                    </div>
+                </div>
+
+                <div class="contacto-form__group">
+                    <label for="asunto">Asunto</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="" selected disabled>Seleccione una opción</option>
+                        <option value="Consulta general">Consulta general</option>
+                        <option value="Servicios industriales">Servicios industriales</option>
+                        <option value="Productos">Productos</option>
+                        <option value="Cotización">Cotización</option>
+                        <option value="Coordinación técnica">Coordinación técnica</option>
+                    </select>
+                </div>
+
+                <div class="contacto-form__group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="6" placeholder="Describa brevemente su consulta o necesidad técnica." required></textarea>
+                </div>
+
+                <button type="submit" class="contacto-form__button">
+                    Enviar mensaje
+                </button>
+
+                <p class="contacto-form__note">
+                    Su mensaje será revisado por nuestro equipo para darle seguimiento.
+                </p>
+
+            </form>
+
+        </div>
+    </section>
+
+
+    <!-- CTA COTIZACIÓN -->
+    <section class="contacto-cta">
+        <div class="contacto-cta__content">
+            <span>¿Necesita una respuesta técnica?</span>
+
+            <h2>También puede solicitar una cotización formal.</h2>
+
+            <p>
+                Si ya conoce el tipo de trabajo requerido, complete el formulario de cotización
+                para enviar los detalles de su necesidad industrial.
+            </p>
+        </div>
+
+        <a href="{{ url_for('cotizacion.index') }}" class="contacto-cta__button">
+            Solicitar cotización
+        </a>
+    </section>
+
+</main>
+
+{% endblock %}

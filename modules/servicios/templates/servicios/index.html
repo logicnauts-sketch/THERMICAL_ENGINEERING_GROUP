@@ -1,0 +1,256 @@
+{% extends "base.html" %}
+
+{% block title %}Servicios | THERMICAL ENGINEERING GROUP SRL{% endblock %}
+
+{% block styles %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/servicios.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<main class="servicios-page">
+
+    <!-- HERO SERVICIOS -->
+    <section class="servicios-hero">
+        <div class="servicios-hero__content">
+            <span class="servicios-hero__eyebrow">
+                Soldadura industrial · Fabricación · Mantenimiento técnico
+            </span>
+
+            <h1>
+                Servicios industriales para operaciones que exigen precisión.
+            </h1>
+
+            <p>
+                Ofrecemos soluciones en soldadura, metalmecánica, fabricación, reparación,
+                mantenimiento y montaje para empresas que necesitan trabajos técnicos confiables.
+            </p>
+        </div>
+
+        <div class="servicios-hero__panel">
+            <span>Enfoque técnico</span>
+
+            <h2>Trabajos pensados para entornos industriales reales.</h2>
+
+            <p>
+                Cada servicio se evalúa según la necesidad del cliente, el tipo de operación,
+                las condiciones del trabajo y el nivel de precisión requerido.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- INTRO -->
+    <section class="servicios-section servicios-section--intro">
+        <div class="servicios-section-header">
+            <span>Nuestros servicios</span>
+
+            <h2>Soluciones técnicas para empresas, plantas y proyectos industriales.</h2>
+
+            <p>
+                Desarrollamos trabajos especializados para clientes que requieren soporte
+                técnico, fabricación metálica y mantenimiento operativo con responsabilidad.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- LISTA DE SERVICIOS -->
+    <section class="servicios-section servicios-section--grid">
+        <div class="servicios-grid">
+
+            <article class="servicio-card">
+                <span>01</span>
+
+                <h3>Soldadura industrial</h3>
+
+                <p>
+                    Trabajos de soldadura para estructuras, piezas, soportes, componentes
+                    metálicos y necesidades técnicas de uso industrial.
+                </p>
+
+                <ul>
+                    <li>Soldadura en estructuras metálicas</li>
+                    <li>Reparación de piezas y componentes</li>
+                    <li>Trabajos correctivos y preventivos</li>
+                </ul>
+            </article>
+
+            <article class="servicio-card">
+                <span>02</span>
+
+                <h3>Fabricación metálica</h3>
+
+                <p>
+                    Fabricación de elementos metálicos a medida según los requerimientos
+                    técnicos del cliente y las condiciones del proyecto.
+                </p>
+
+                <ul>
+                    <li>Soportes metálicos</li>
+                    <li>Bases y estructuras</li>
+                    <li>Componentes personalizados</li>
+                </ul>
+            </article>
+
+            <article class="servicio-card">
+                <span>03</span>
+
+                <h3>Mantenimiento industrial</h3>
+
+                <p>
+                    Soporte técnico para mantenimiento, reparación y adecuación de elementos
+                    industriales o metalmecánicos.
+                </p>
+
+                <ul>
+                    <li>Mantenimiento correctivo</li>
+                    <li>Adecuaciones técnicas</li>
+                    <li>Reparaciones operativas</li>
+                </ul>
+            </article>
+
+            <article class="servicio-card">
+                <span>04</span>
+
+                <h3>Montaje metalmecánico</h3>
+
+                <p>
+                    Apoyo en instalación, montaje y adecuación de elementos metálicos
+                    para proyectos comerciales e industriales.
+                </p>
+
+                <ul>
+                    <li>Montaje de estructuras</li>
+                    <li>Instalación de piezas metálicas</li>
+                    <li>Ajustes y adecuaciones en sitio</li>
+                </ul>
+            </article>
+
+            <article class="servicio-card">
+                <span>05</span>
+
+                <h3>Reparación de estructuras</h3>
+
+                <p>
+                    Evaluación y reparación de estructuras metálicas afectadas por desgaste,
+                    uso operativo o necesidades de mejora.
+                </p>
+
+                <ul>
+                    <li>Refuerzos estructurales</li>
+                    <li>Corrección de fallas metálicas</li>
+                    <li>Recuperación de componentes</li>
+                </ul>
+            </article>
+
+            <article class="servicio-card">
+                <span>06</span>
+
+                <h3>Soluciones a medida</h3>
+
+                <p>
+                    Desarrollo de soluciones técnicas personalizadas para empresas con
+                    necesidades específicas en soldadura y metalmecánica.
+                </p>
+
+                <ul>
+                    <li>Evaluación del requerimiento</li>
+                    <li>Propuesta técnica</li>
+                    <li>Ejecución según necesidad</li>
+                </ul>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- PROCESO -->
+    <section class="servicios-section servicios-section--process">
+        <div class="servicios-section-header">
+            <span>Proceso de servicio</span>
+
+            <h2>Trabajamos con una ruta clara para reducir improvisaciones.</h2>
+        </div>
+
+        <div class="servicios-process-grid">
+            <article>
+                <span>Paso 1</span>
+
+                <h3>Recepción de solicitud</h3>
+
+                <p>
+                    Recibimos los detalles iniciales del trabajo, ubicación, tipo de servicio
+                    requerido y condiciones generales.
+                </p>
+            </article>
+
+            <article>
+                <span>Paso 2</span>
+
+                <h3>Evaluación técnica</h3>
+
+                <p>
+                    Analizamos el alcance, materiales, dificultad, urgencia y condiciones
+                    necesarias para ejecutar el trabajo.
+                </p>
+            </article>
+
+            <article>
+                <span>Paso 3</span>
+
+                <h3>Propuesta y ejecución</h3>
+
+                <p>
+                    Presentamos una respuesta clara y procedemos con la ejecución del trabajo
+                    según lo acordado con el cliente.
+                </p>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- SECTORES -->
+    <section class="servicios-section servicios-section--sectors">
+        <div class="servicios-section-header">
+            <span>Sectores atendidos</span>
+
+            <h2>Servicios orientados a empresas que necesitan soporte técnico confiable.</h2>
+        </div>
+
+        <div class="servicios-sectors-grid">
+            <div>Industrias</div>
+            <div>Plantas de producción</div>
+            <div>Constructoras</div>
+            <div>Comercios</div>
+            <div>Proyectos especiales</div>
+            <div>Mantenimiento operativo</div>
+        </div>
+    </section>
+
+
+    <!-- CTA FINAL -->
+    <section class="servicios-cta">
+        <div class="servicios-cta__content">
+            <span>Solicite una evaluación</span>
+
+            <h2>¿Necesita un servicio industrial específico?</h2>
+
+            <p>
+                Envíenos los detalles de su necesidad y nuestro equipo revisará el caso
+                para ofrecerle una respuesta técnica adecuada.
+            </p>
+        </div>
+
+        <a href="{{ url_for('cotizacion.index') }}" class="servicios-cta__button">
+            Solicitar cotización
+        </a>
+    </section>
+
+</main>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/servicios.js') }}"></script>
+{% endblock %}

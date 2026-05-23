@@ -1,0 +1,849 @@
+/* =========================================================
+   HOME | THERMICAL ENGINEERING GROUP SRL
+   Diseño industrial profesional / sobrio / pastel
+========================================================= */
+
+.home-page {
+    --home-navy: #13293d;
+    --home-navy-soft: #1f3a50;
+    --home-steel: #647887;
+    --home-steel-soft: #dfe8eb;
+    --home-cream: #f5f1ea;
+    --home-cream-2: #fbfaf7;
+    --home-white: #ffffff;
+    --home-text: #1f2d38;
+    --home-muted: #657580;
+    --home-border: #d7e0e4;
+    --home-accent: #d99352;
+    --home-accent-dark: #a96835;
+    --home-accent-soft: #f4ddc6;
+    --home-card: #ffffff;
+    --home-shadow: 0 18px 45px rgba(19, 41, 61, 0.11);
+    --home-shadow-strong: 0 28px 70px rgba(19, 41, 61, 0.18);
+
+    background: var(--home-cream);
+    color: var(--home-text);
+    overflow: hidden;
+}
+
+/* =========================================================
+   RESET LOCAL
+========================================================= */
+
+.home-page *,
+.home-page *::before,
+.home-page *::after {
+    box-sizing: border-box;
+}
+
+.home-page a {
+    color: inherit;
+}
+
+.home-page p,
+.home-page h1,
+.home-page h2,
+.home-page h3 {
+    margin-top: 0;
+}
+
+/* =========================================================
+   ANIMACIONES BASE
+========================================================= */
+
+.home-page [data-reveal] {
+    opacity: 0;
+    transform: translateY(22px);
+    transition:
+        opacity 0.75s ease,
+        transform 0.75s ease;
+}
+
+.home-page [data-reveal].is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-page [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+/* =========================================================
+   BOTONES HOME
+========================================================= */
+
+.home-page .home-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 1.35rem;
+    border-radius: 999px;
+    font-size: 0.92rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+    border: 1px solid transparent;
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.home-page .home-btn--primary {
+    background: var(--home-accent);
+    color: var(--home-white);
+    box-shadow: 0 14px 28px rgba(217, 147, 82, 0.26);
+}
+
+.home-page .home-btn--primary:hover {
+    background: var(--home-accent-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 18px 36px rgba(169, 104, 53, 0.28);
+}
+
+.home-page .home-btn--secondary {
+    background: rgba(255, 255, 255, 0.16);
+    color: var(--home-white);
+    border-color: rgba(255, 255, 255, 0.38);
+}
+
+.home-page .home-btn--secondary:hover {
+    background: rgba(255, 255, 255, 0.24);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   HERO PRINCIPAL
+========================================================= */
+
+.home-page .home-hero {
+    position: relative;
+    min-height: calc(100vh - 80px);
+    padding: 7rem 6% 5rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) 390px;
+    align-items: end;
+    gap: 3rem;
+    color: var(--home-white);
+    overflow: hidden;
+    background:
+        linear-gradient(120deg, rgba(19, 41, 61, 0.93), rgba(31, 58, 80, 0.72)),
+        url("../img/home/hero-soldadura.jpg") center/cover no-repeat;
+}
+
+.home-page .home-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 16% 20%, rgba(217, 147, 82, 0.26), transparent 30%),
+        radial-gradient(circle at 82% 72%, rgba(223, 232, 235, 0.12), transparent 35%),
+        linear-gradient(90deg, rgba(19, 41, 61, 0.88), rgba(19, 41, 61, 0.18));
+    pointer-events: none;
+}
+
+.home-page .home-hero::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 150px;
+    background: linear-gradient(to bottom, transparent, var(--home-cream));
+    pointer-events: none;
+}
+
+.home-page .home-hero__overlay {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    background-size: 72px 72px;
+    opacity: 0.32;
+}
+
+.home-page .home-hero__content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.home-page .home-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1.15rem;
+    color: var(--home-accent-soft);
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.home-page .home-hero__eyebrow::before {
+    content: "";
+    width: 36px;
+    height: 2px;
+    background: var(--home-accent);
+}
+
+.home-page .home-hero__title {
+    max-width: 860px;
+    margin-bottom: 1.35rem;
+    font-size: clamp(2.45rem, 5.6vw, 5.35rem);
+    line-height: 0.98;
+    letter-spacing: -0.06em;
+    font-weight: 900;
+}
+
+.home-page .home-hero__description {
+    max-width: 690px;
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: clamp(1rem, 1.5vw, 1.14rem);
+    line-height: 1.75;
+}
+
+.home-page .home-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.home-page .home-hero__panel {
+    position: relative;
+    z-index: 2;
+    padding: 1.8rem;
+    border-radius: 1.35rem;
+    background: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(16px);
+    box-shadow: var(--home-shadow-strong);
+}
+
+.home-page .home-hero__panel-label {
+    margin-bottom: 0.75rem;
+    color: var(--home-accent-soft);
+    font-size: 0.76rem;
+    font-weight: 900;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.home-page .home-hero__panel h2 {
+    margin-bottom: 0.9rem;
+    font-size: 1.45rem;
+    line-height: 1.17;
+}
+
+.home-page .home-hero__panel p:last-child {
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, 0.76);
+    line-height: 1.65;
+}
+
+/* =========================================================
+   FRANJA DE AUTORIDAD
+========================================================= */
+
+.home-page .home-trust-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: var(--home-steel-soft);
+    border-top: 1px solid var(--home-border);
+    border-bottom: 1px solid var(--home-border);
+}
+
+.home-page .home-trust-strip__item {
+    min-height: 118px;
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-right: 1px solid var(--home-border);
+}
+
+.home-page .home-trust-strip__item:last-child {
+    border-right: none;
+}
+
+.home-page .home-trust-strip__item span {
+    margin-bottom: 0.55rem;
+    color: var(--home-accent-dark);
+    font-size: 0.76rem;
+    font-weight: 900;
+    letter-spacing: 0.14em;
+}
+
+.home-page .home-trust-strip__item p {
+    margin-bottom: 0;
+    color: var(--home-navy);
+    font-size: 0.98rem;
+    line-height: 1.45;
+    font-weight: 800;
+}
+
+/* =========================================================
+   SECCIONES GENERALES HOME
+========================================================= */
+
+.home-page .home-section {
+    padding: 6rem 6%;
+    background: var(--home-cream);
+}
+
+.home-page .home-section-header {
+    max-width: 790px;
+    margin-bottom: 3rem;
+}
+
+.home-page .home-section-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+    color: var(--home-accent-dark);
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+}
+
+.home-page .home-section-kicker::before {
+    content: "";
+    width: 36px;
+    height: 2px;
+    background: var(--home-accent);
+}
+
+.home-page .home-section-header h2 {
+    margin-bottom: 0;
+    color: var(--home-navy);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+    font-weight: 900;
+}
+
+.home-page .home-section-header p {
+    max-width: 700px;
+    margin-top: 1rem;
+    margin-bottom: 0;
+    color: var(--home-muted);
+    font-size: 1.03rem;
+    line-height: 1.7;
+}
+
+.home-page .home-section-header--light h2 {
+    color: var(--home-white);
+}
+
+.home-page .home-section-header--light p {
+    color: rgba(255, 255, 255, 0.74);
+}
+
+.home-page .home-section-header--light .home-section-kicker {
+    color: var(--home-accent-soft);
+}
+
+.home-page .home-text-link {
+    display: inline-flex;
+    margin-top: 1rem;
+    color: var(--home-accent-dark);
+    font-weight: 850;
+    text-decoration: none;
+}
+
+.home-page .home-text-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================================================
+   INTRO EMPRESA
+========================================================= */
+
+.home-page .home-section--intro {
+    background: linear-gradient(180deg, var(--home-cream), var(--home-white));
+}
+
+.home-page .home-intro-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.home-page .home-intro-text {
+    padding: 2.35rem;
+    border-radius: 1.35rem;
+    background: var(--home-card);
+    border: 1px solid rgba(215, 224, 228, 0.85);
+    box-shadow: var(--home-shadow);
+}
+
+.home-page .home-intro-text p {
+    margin-bottom: 1.1rem;
+    color: #43535f;
+    font-size: 1.03rem;
+    line-height: 1.8;
+}
+
+.home-page .home-intro-text p:last-of-type {
+    margin-bottom: 0;
+}
+
+.home-page .home-intro-card {
+    padding: 2.35rem;
+    border-radius: 1.35rem;
+    color: var(--home-white);
+    background:
+        linear-gradient(145deg, rgba(19, 41, 61, 0.95), rgba(31, 58, 80, 0.88)),
+        url("../img/home/metal-texture.jpg") center/cover no-repeat;
+    box-shadow: var(--home-shadow-strong);
+}
+
+.home-page .home-intro-card h3 {
+    margin-bottom: 1.35rem;
+    font-size: 1.65rem;
+    line-height: 1.15;
+}
+
+.home-page .home-intro-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.home-page .home-intro-card li {
+    position: relative;
+    padding: 0.95rem 0 0.95rem 1.6rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    color: rgba(255, 255, 255, 0.84);
+    font-weight: 750;
+}
+
+.home-page .home-intro-card li:last-child {
+    border-bottom: none;
+}
+
+.home-page .home-intro-card li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 1.34rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--home-accent);
+}
+
+/* =========================================================
+   SERVICIOS
+========================================================= */
+
+.home-page .home-section--dark {
+    background:
+        linear-gradient(135deg, rgba(19, 41, 61, 0.98), rgba(31, 58, 80, 0.96));
+    color: var(--home-white);
+}
+
+.home-page .home-services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.home-page .home-service-card {
+    position: relative;
+    min-height: 300px;
+    padding: 1.8rem;
+    border-radius: 1.25rem;
+    background: rgba(255, 255, 255, 0.075);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    overflow: hidden;
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease,
+        opacity 0.25s ease;
+}
+
+.home-page .home-service-card::after {
+    content: "";
+    position: absolute;
+    right: -55px;
+    bottom: -55px;
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    background: rgba(217, 147, 82, 0.13);
+    transition: transform 0.25s ease;
+}
+
+.home-page .home-service-card:hover {
+    transform: translateY(-7px);
+    background: rgba(255, 255, 255, 0.11);
+    border-color: rgba(217, 147, 82, 0.52);
+}
+
+.home-page .home-service-card:hover::after {
+    transform: scale(1.25);
+}
+
+.home-page .home-service-card__number {
+    color: var(--home-accent-soft);
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.14em;
+}
+
+.home-page .home-service-card h3 {
+    margin: 1rem 0;
+    font-size: 1.28rem;
+    line-height: 1.18;
+}
+
+.home-page .home-service-card p {
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, 0.72);
+    line-height: 1.7;
+}
+
+.home-page .home-service-card a {
+    position: absolute;
+    left: 1.8rem;
+    bottom: 1.8rem;
+    z-index: 2;
+    color: var(--home-accent-soft);
+    font-weight: 850;
+    text-decoration: none;
+}
+
+.home-page .home-service-card a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================================
+   PROCESO
+========================================================= */
+
+.home-page .home-section--process {
+    background: var(--home-white);
+}
+
+.home-page .home-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+}
+
+.home-page .home-process-step {
+    padding: 2rem;
+    border-radius: 1.25rem;
+    background: var(--home-cream-2);
+    border: 1px solid var(--home-border);
+    box-shadow: 0 12px 34px rgba(19, 41, 61, 0.06);
+}
+
+.home-page .home-process-step span {
+    display: inline-flex;
+    margin-bottom: 1.1rem;
+    padding: 0.38rem 0.75rem;
+    border-radius: 999px;
+    background: var(--home-accent-soft);
+    color: var(--home-accent-dark);
+    font-size: 0.78rem;
+    font-weight: 900;
+}
+
+.home-page .home-process-step h3 {
+    margin-bottom: 0.8rem;
+    color: var(--home-navy);
+    font-size: 1.28rem;
+}
+
+.home-page .home-process-step p {
+    margin-bottom: 0;
+    color: #52636f;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   SECTORES
+========================================================= */
+
+.home-page .home-section--sectors {
+    background: linear-gradient(180deg, var(--home-cream), var(--home-steel-soft));
+}
+
+.home-page .home-sectors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.home-page .home-sector-item {
+    padding: 1.3rem 1.4rem;
+    border-radius: 1rem;
+    background: var(--home-white);
+    color: var(--home-navy);
+    font-weight: 900;
+    border: 1px solid rgba(215, 224, 228, 0.9);
+    border-left: 4px solid var(--home-accent);
+    box-shadow: 0 12px 30px rgba(19, 41, 61, 0.08);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.home-page .home-sector-item:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--home-shadow);
+}
+
+/* =========================================================
+   PRODUCTOS PREVIEW
+========================================================= */
+
+.home-page .home-section--products-preview {
+    background: var(--home-cream);
+}
+
+.home-page .home-products-preview {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 3rem;
+    border-radius: 1.5rem;
+    color: var(--home-white);
+    background:
+        linear-gradient(135deg, rgba(19, 41, 61, 0.94), rgba(31, 58, 80, 0.82)),
+        url("../img/home/productos-industriales.jpg") center/cover no-repeat;
+    box-shadow: var(--home-shadow-strong);
+    overflow: hidden;
+}
+
+.home-page .home-products-preview__content h2 {
+    max-width: 720px;
+    margin-bottom: 1.1rem;
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+    font-weight: 900;
+}
+
+.home-page .home-products-preview__content p {
+    max-width: 660px;
+    margin-bottom: 1.8rem;
+    color: rgba(255, 255, 255, 0.76);
+    font-size: 1.03rem;
+    line-height: 1.75;
+}
+
+.home-page .home-products-preview__list {
+    display: grid;
+    gap: 0.9rem;
+}
+
+.home-page .home-products-preview__list div {
+    padding: 1.1rem 1.3rem;
+    border-radius: 0.95rem;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.17);
+    font-weight: 850;
+    backdrop-filter: blur(8px);
+}
+
+/* =========================================================
+   POR QUÉ ELEGIRNOS
+========================================================= */
+
+.home-page .home-section--why {
+    background: var(--home-white);
+}
+
+.home-page .home-why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+}
+
+.home-page .home-why-grid article {
+    padding: 2rem;
+    border-radius: 1.25rem;
+    background: var(--home-cream-2);
+    border: 1px solid var(--home-border);
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.home-page .home-why-grid article:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--home-shadow);
+    border-color: rgba(217, 147, 82, 0.45);
+}
+
+.home-page .home-why-grid h3 {
+    margin-bottom: 0.8rem;
+    color: var(--home-navy);
+    font-size: 1.28rem;
+}
+
+.home-page .home-why-grid p {
+    margin-bottom: 0;
+    color: #52636f;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   CTA FINAL
+========================================================= */
+
+.home-page .home-cta {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 2rem;
+    padding: 4rem 6%;
+    color: var(--home-white);
+    background:
+        radial-gradient(circle at 82% 18%, rgba(217, 147, 82, 0.22), transparent 28%),
+        linear-gradient(135deg, rgba(19, 41, 61, 0.98), rgba(31, 58, 80, 0.95));
+}
+
+.home-page .home-cta__content span {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    color: var(--home-accent-soft);
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+}
+
+.home-page .home-cta__content h2 {
+    max-width: 780px;
+    margin-bottom: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+    font-weight: 900;
+}
+
+.home-page .home-cta__content p {
+    max-width: 680px;
+    margin-top: 1rem;
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, 0.74);
+    line-height: 1.7;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1180px) {
+    .home-page .home-hero {
+        grid-template-columns: 1fr;
+        align-items: center;
+    }
+
+    .home-page .home-hero__panel {
+        max-width: 680px;
+    }
+
+    .home-page .home-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-page .home-products-preview {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .home-page .home-trust-strip {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-page .home-trust-strip__item:nth-child(2) {
+        border-right: none;
+    }
+
+    .home-page .home-intro-grid,
+    .home-page .home-process-grid,
+    .home-page .home-why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page .home-sectors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-page .home-cta {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .home-page .home-hero {
+        min-height: auto;
+        padding: 5.25rem 1.2rem 4rem;
+    }
+
+    .home-page .home-hero__title {
+        letter-spacing: -0.045em;
+    }
+
+    .home-page .home-hero__actions {
+        flex-direction: column;
+    }
+
+    .home-page .home-btn {
+        width: 100%;
+    }
+
+    .home-page .home-hero__panel,
+    .home-page .home-intro-text,
+    .home-page .home-intro-card,
+    .home-page .home-products-preview {
+        padding: 1.5rem;
+        border-radius: 1.1rem;
+    }
+
+    .home-page .home-trust-strip,
+    .home-page .home-services-grid,
+    .home-page .home-sectors-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page .home-trust-strip__item {
+        border-right: none;
+        border-bottom: 1px solid var(--home-border);
+    }
+
+    .home-page .home-trust-strip__item:last-child {
+        border-bottom: none;
+    }
+
+    .home-page .home-section {
+        padding: 4rem 1.2rem;
+    }
+
+    .home-page .home-service-card {
+        min-height: 280px;
+    }
+
+    .home-page .home-cta {
+        padding: 3.5rem 1.2rem;
+    }
+}

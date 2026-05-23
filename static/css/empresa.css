@@ -1,0 +1,605 @@
+/* =========================================================
+   EMPRESA | THERMICAL ENGINEERING GROUP SRL
+   Estilo institucional industrial / sobrio / profesional
+========================================================= */
+
+.empresa-page {
+    --empresa-navy: #13293d;
+    --empresa-navy-2: #1f3a50;
+    --empresa-steel: #647887;
+    --empresa-steel-soft: #dfe8eb;
+    --empresa-cream: #f5f1ea;
+    --empresa-cream-2: #fbfaf7;
+    --empresa-white: #ffffff;
+    --empresa-text: #1f2d38;
+    --empresa-muted: #657580;
+    --empresa-border: #d7e0e4;
+    --empresa-accent: #d99352;
+    --empresa-accent-dark: #a96835;
+    --empresa-accent-soft: #f4ddc6;
+    --empresa-shadow: 0 18px 45px rgba(19, 41, 61, 0.11);
+    --empresa-shadow-strong: 0 28px 70px rgba(19, 41, 61, 0.18);
+
+    background: var(--empresa-cream);
+    color: var(--empresa-text);
+    overflow: hidden;
+}
+
+/* =========================================================
+   HERO EMPRESA
+========================================================= */
+
+.empresa-page .empresa-hero {
+    position: relative;
+    min-height: 620px;
+    padding: 7rem max(6%, calc((100% - 1180px) / 2)) 5rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) 390px;
+    align-items: end;
+    gap: 3rem;
+    color: var(--empresa-white);
+    background:
+        linear-gradient(120deg, rgba(19, 41, 61, 0.94), rgba(31, 58, 80, 0.74)),
+        url("../img/empresa/empresa-hero.jpg") center/cover no-repeat;
+}
+
+.empresa-page .empresa-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(217, 147, 82, 0.22), transparent 30%),
+        linear-gradient(90deg, rgba(19, 41, 61, 0.9), rgba(19, 41, 61, 0.24));
+    pointer-events: none;
+}
+
+.empresa-page .empresa-hero::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 130px;
+    background: linear-gradient(to bottom, transparent, var(--empresa-cream));
+    pointer-events: none;
+}
+
+.empresa-page .empresa-hero__content,
+.empresa-page .empresa-hero__panel {
+    position: relative;
+    z-index: 2;
+}
+
+.empresa-page .empresa-hero__content {
+    max-width: 830px;
+}
+
+.empresa-page .empresa-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1.15rem;
+    color: var(--empresa-accent-soft);
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.empresa-page .empresa-hero__eyebrow::before {
+    content: "";
+    width: 36px;
+    height: 2px;
+    background: var(--empresa-accent);
+}
+
+.empresa-page .empresa-hero h1 {
+    max-width: 850px;
+    margin: 0 0 1.35rem;
+    font-size: clamp(2.4rem, 5.4vw, 5rem);
+    line-height: 0.98;
+    letter-spacing: -0.055em;
+    font-weight: 900;
+}
+
+.empresa-page .empresa-hero__content p {
+    max-width: 720px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: clamp(1rem, 1.45vw, 1.14rem);
+    line-height: 1.75;
+}
+
+.empresa-page .empresa-hero__panel {
+    padding: 1.8rem;
+    border-radius: 1.35rem;
+    background: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(16px);
+    box-shadow: var(--empresa-shadow-strong);
+}
+
+.empresa-page .empresa-hero__panel span {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    color: var(--empresa-accent-soft);
+    font-size: 0.76rem;
+    font-weight: 900;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.empresa-page .empresa-hero__panel h2 {
+    margin: 0 0 0.9rem;
+    font-size: 1.45rem;
+    line-height: 1.17;
+}
+
+.empresa-page .empresa-hero__panel p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.76);
+    line-height: 1.65;
+}
+
+/* =========================================================
+   SECCIONES GENERALES
+========================================================= */
+
+.empresa-page .empresa-section {
+    padding: 6rem 6%;
+    background: var(--empresa-cream);
+}
+
+.empresa-page .empresa-section > * {
+    width: min(1180px, 100%);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.empresa-page .empresa-section-header {
+    max-width: 790px;
+    margin-bottom: 3rem;
+}
+
+.empresa-page .empresa-section-header span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+    color: var(--empresa-accent-dark);
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+}
+
+.empresa-page .empresa-section-header span::before {
+    content: "";
+    width: 36px;
+    height: 2px;
+    background: var(--empresa-accent);
+}
+
+.empresa-page .empresa-section-header h2 {
+    margin: 0;
+    color: var(--empresa-navy);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+    font-weight: 900;
+}
+
+.empresa-page .empresa-section-header p {
+    max-width: 720px;
+    margin: 1rem 0 0;
+    color: var(--empresa-muted);
+    font-size: 1.03rem;
+    line-height: 1.7;
+}
+
+.empresa-page .empresa-section-header--light h2 {
+    color: var(--empresa-white);
+}
+
+.empresa-page .empresa-section-header--light p {
+    color: rgba(255, 255, 255, 0.74);
+}
+
+.empresa-page .empresa-section-header--light span {
+    color: var(--empresa-accent-soft);
+}
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.empresa-page .empresa-section--intro {
+    background: linear-gradient(180deg, var(--empresa-cream), var(--empresa-white));
+}
+
+.empresa-page .empresa-intro-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.empresa-page .empresa-intro-text {
+    padding: 2.35rem;
+    border-radius: 1.35rem;
+    background: var(--empresa-white);
+    border: 1px solid rgba(215, 224, 228, 0.85);
+    box-shadow: var(--empresa-shadow);
+}
+
+.empresa-page .empresa-intro-text p {
+    margin: 0 0 1.15rem;
+    color: #43535f;
+    font-size: 1.03rem;
+    line-height: 1.8;
+}
+
+.empresa-page .empresa-intro-text p:last-child {
+    margin-bottom: 0;
+}
+
+.empresa-page .empresa-intro-card {
+    padding: 2.35rem;
+    border-radius: 1.35rem;
+    color: var(--empresa-white);
+    background:
+        linear-gradient(145deg, rgba(19, 41, 61, 0.95), rgba(31, 58, 80, 0.88)),
+        url("../img/empresa/metal-texture.jpg") center/cover no-repeat;
+    box-shadow: var(--empresa-shadow-strong);
+}
+
+.empresa-page .empresa-intro-card h3 {
+    margin: 0 0 1.35rem;
+    font-size: 1.65rem;
+    line-height: 1.15;
+}
+
+.empresa-page .empresa-intro-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.empresa-page .empresa-intro-card li {
+    position: relative;
+    padding: 0.95rem 0 0.95rem 1.6rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    color: rgba(255, 255, 255, 0.84);
+    font-weight: 750;
+}
+
+.empresa-page .empresa-intro-card li:last-child {
+    border-bottom: none;
+}
+
+.empresa-page .empresa-intro-card li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 1.34rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--empresa-accent);
+}
+
+/* =========================================================
+   CAPACIDAD TÉCNICA
+========================================================= */
+
+.empresa-page .empresa-section--dark {
+    background:
+        radial-gradient(circle at 90% 10%, rgba(217, 147, 82, 0.16), transparent 30%),
+        linear-gradient(135deg, rgba(19, 41, 61, 0.98), rgba(31, 58, 80, 0.96));
+    color: var(--empresa-white);
+}
+
+.empresa-page .empresa-capacity-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.empresa-page .empresa-capacity-grid article {
+    position: relative;
+    min-height: 260px;
+    padding: 1.8rem;
+    border-radius: 1.25rem;
+    background: rgba(255, 255, 255, 0.075);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    overflow: hidden;
+    transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+.empresa-page .empresa-capacity-grid article::after {
+    content: "";
+    position: absolute;
+    right: -55px;
+    bottom: -55px;
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    background: rgba(217, 147, 82, 0.13);
+    transition: transform 0.25s ease;
+}
+
+.empresa-page .empresa-capacity-grid article:hover {
+    transform: translateY(-7px);
+    background: rgba(255, 255, 255, 0.11);
+    border-color: rgba(217, 147, 82, 0.52);
+}
+
+.empresa-page .empresa-capacity-grid article:hover::after {
+    transform: scale(1.25);
+}
+
+.empresa-page .empresa-capacity-grid article > span {
+    color: var(--empresa-accent-soft);
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.14em;
+}
+
+.empresa-page .empresa-capacity-grid h3 {
+    margin: 1rem 0;
+    font-size: 1.28rem;
+    line-height: 1.18;
+}
+
+.empresa-page .empresa-capacity-grid p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.72);
+    line-height: 1.7;
+}
+
+/* =========================================================
+   MISIÓN / VISIÓN / VALORES
+========================================================= */
+
+.empresa-page .empresa-section--values {
+    background: var(--empresa-white);
+}
+
+.empresa-page .empresa-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+}
+
+.empresa-page .empresa-values-grid article {
+    padding: 2rem;
+    border-radius: 1.25rem;
+    background: var(--empresa-cream-2);
+    border: 1px solid var(--empresa-border);
+    box-shadow: 0 12px 34px rgba(19, 41, 61, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.empresa-page .empresa-values-grid article:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--empresa-shadow);
+    border-color: rgba(217, 147, 82, 0.45);
+}
+
+.empresa-page .empresa-values-grid span {
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding: 0.38rem 0.75rem;
+    border-radius: 999px;
+    background: var(--empresa-accent-soft);
+    color: var(--empresa-accent-dark);
+    font-size: 0.78rem;
+    font-weight: 900;
+}
+
+.empresa-page .empresa-values-grid h3 {
+    margin: 0 0 0.8rem;
+    color: var(--empresa-navy);
+    font-size: 1.28rem;
+    line-height: 1.25;
+}
+
+.empresa-page .empresa-values-grid p {
+    margin: 0;
+    color: #52636f;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   DIFERENCIALES
+========================================================= */
+
+.empresa-page .empresa-section--differentials {
+    background: linear-gradient(180deg, var(--empresa-cream), var(--empresa-steel-soft));
+}
+
+.empresa-page .empresa-differentials-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.empresa-page .empresa-differentials-grid article {
+    padding: 1.7rem;
+    border-radius: 1.1rem;
+    background: var(--empresa-white);
+    color: var(--empresa-navy);
+    border: 1px solid rgba(215, 224, 228, 0.9);
+    border-left: 4px solid var(--empresa-accent);
+    box-shadow: 0 12px 30px rgba(19, 41, 61, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.empresa-page .empresa-differentials-grid article:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--empresa-shadow);
+}
+
+.empresa-page .empresa-differentials-grid h3 {
+    margin: 0 0 0.8rem;
+    color: var(--empresa-navy);
+    font-size: 1.15rem;
+    line-height: 1.25;
+}
+
+.empresa-page .empresa-differentials-grid p {
+    margin: 0;
+    color: #52636f;
+    line-height: 1.65;
+}
+
+/* =========================================================
+   CTA FINAL
+========================================================= */
+
+.empresa-page .empresa-cta {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 2rem;
+    padding: 4rem max(6%, calc((100% - 1180px) / 2));
+    color: var(--empresa-white);
+    background:
+        radial-gradient(circle at 82% 18%, rgba(217, 147, 82, 0.22), transparent 28%),
+        linear-gradient(135deg, rgba(19, 41, 61, 0.98), rgba(31, 58, 80, 0.95));
+}
+
+.empresa-page .empresa-cta__content span {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    color: var(--empresa-accent-soft);
+    font-size: 0.78rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+}
+
+.empresa-page .empresa-cta__content h2 {
+    max-width: 780px;
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.05;
+    letter-spacing: -0.05em;
+    font-weight: 900;
+}
+
+.empresa-page .empresa-cta__content p {
+    max-width: 680px;
+    margin: 1rem 0 0;
+    color: rgba(255, 255, 255, 0.74);
+    line-height: 1.7;
+}
+
+.empresa-page .empresa-cta__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 1.35rem;
+    border-radius: 999px;
+    background: var(--empresa-accent);
+    color: var(--empresa-white);
+    font-size: 0.92rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+    box-shadow: 0 14px 28px rgba(217, 147, 82, 0.26);
+    transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.empresa-page .empresa-cta__button:hover {
+    background: var(--empresa-accent-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 18px 36px rgba(169, 104, 53, 0.28);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1180px) {
+    .empresa-page .empresa-hero {
+        grid-template-columns: 1fr;
+        align-items: center;
+    }
+
+    .empresa-page .empresa-hero__panel {
+        max-width: 680px;
+    }
+
+    .empresa-page .empresa-differentials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .empresa-page .empresa-intro-grid,
+    .empresa-page .empresa-capacity-grid,
+    .empresa-page .empresa-values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .empresa-page .empresa-cta {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .empresa-page .empresa-hero {
+        min-height: auto;
+        padding: 5.25rem 1.2rem 4rem;
+    }
+
+    .empresa-page .empresa-hero h1 {
+        letter-spacing: -0.045em;
+    }
+
+    .empresa-page .empresa-hero__panel,
+    .empresa-page .empresa-intro-text,
+    .empresa-page .empresa-intro-card {
+        padding: 1.5rem;
+        border-radius: 1.1rem;
+    }
+
+    .empresa-page .empresa-section {
+        padding: 4rem 1.2rem;
+    }
+
+    .empresa-page .empresa-differentials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .empresa-page .empresa-cta {
+        padding: 3.5rem 1.2rem;
+    }
+
+    .empresa-page .empresa-cta__button {
+        width: 100%;
+    }
+}
+
+/* ===============================
+   ANIMACIONES JS
+================================ */
+
+.empresa-page .empresa-reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.empresa-page .empresa-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .empresa-page .empresa-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
